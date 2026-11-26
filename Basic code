@@ -16,4 +16,30 @@ setupDifficulty(difficulty);
 initializeGame();
 }
 
+private void setupDifficulty(String difficulty){
+switch (difficulty.toLowercase()){
+case "easy":
+movesLeft: 100;
+drawCount: 1;
+break;
 
+case "medium"
+movesLeft: 70;
+drawCount: 2;
+break;
+
+case "hard"
+movesLeft: 40;
+drawCount: 3;
+}
+
+}
+private void initializeGame(){
+for (Suit suit: Suit.values(){
+foundations.add(new FoundationPile(suit));
+for (int i = 1; i<= 13; i++){
+deck.add(new Card(suit, i));
+}
+}
+Collections.shuffle(deck);
+}
