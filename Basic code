@@ -4,3 +4,16 @@ import java.util.List;
 import java.util.Scanner;
 
 public class SolitaireGame{
+private ArrayList<card> deck;
+private ArrayList<FoundationPile> foundations;
+private int moveLeft;
+private int drawCount;
+
+public SolitaireGame(String difficulty){
+deck = new ArrayList<>();
+foundations = new ArrayList<>();
+setupDifficulty(difficulty);
+initializeGame();
+}
+
+
