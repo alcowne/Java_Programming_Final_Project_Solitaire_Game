@@ -7,7 +7,7 @@ Group members: Ash Cowne and Giselle Juarez Santoyo
 
 
 Description of the application:
-A classic game of Solitaire that can be played on your computer. With easy, medium, and hard, maybe other modes.
+A classic game of Solitaire that can be played on your computer. With easy, medium, and hard mode.
 
 
 Major features:
