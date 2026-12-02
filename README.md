@@ -13,7 +13,7 @@ A classic game of Solitaire that can be played on your computer. With easy, medi
 Major features:
 * Card suites
 * Number tracker for where cards can be placed.
-* Piles from Ace onward to but the cards in.
+* Piles from Ace onward to put the cards in.
 * Shuffled deck to use in the game.
 * Moves based on game difficulty.
 
